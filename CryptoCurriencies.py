@@ -1,3 +1,28 @@
+"""
+------------------------------------------------------------
+ Script Name:        CryptoCurrencies.py
+ Description:        This script retrieves and displays real-time
+                     cryptocurrency statistics, including price,
+                     market capitalization, and 24-hour change.
+
+ Author:             Razo Bazeyan
+ Created On:         05.12.2025
+ Last Modified:      08.12.2025
+
+ Version:            1.1
+ Python Version:     3.x
+
+ Usage:
+     python CryptoCurrencies.py
+
+ Dependencies:
+     - requests
+
+ Notes:
+     - Uses the CoinGecko API for cryptocurrency data.
+------------------------------------------------------------
+"""
+
 import requests
 from datetime import datetime
 
